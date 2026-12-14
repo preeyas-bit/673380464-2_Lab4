@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&display=swap');
+
+:root {
+  --cream: #f4ecd6;
+  --paper: #fffaf0;
+  --yellow: #fbe7a1;
+  --yellow-dark: #f2d46b;
+  --brown: #4a2c1c;
+  --blue: #c4dcea;
+  --coral: #e8584a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 16px 48px;
+  background-color: var(--cream);
+  font-family: 'Poppins', Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--brown);
+}
+
+/* ===== หัวเว็บ (h1 และ h2 ที่อยู่ติด body) ===== */
+body > h1 {
+  margin: 0;
+  padding: 36px 20px 28px;
+  background-color: var(--brown);
+  border-radius: 28px 28px 0 0;
+  color: var(--yellow);
+  font-size: 34px;
+  font-weight: 800;
+  text-align: center;
+  line-height: 1.3;
+}
+
+body > h2 {
+  margin: 0 0 28px;
+  padding: 0 20px 28px;
+  background-color: var(--brown);
+  border-radius: 0 0 28px 28px;
+  color: var(--blue);
+  font-size: 18px;
+  font-weight: 500;
+  text-align: center;
+  box-shadow: 8px 8px 0 var(--yellow-dark);
+}
+
+/* ===== การ์ดแต่ละหัวข้อ ===== */
+div {
+  margin-bottom: 24px;
+  padding: 24px 28px;
+  background-color: var(--paper);
+  border: 3px solid var(--brown);
+  border-radius: 24px;
+  box-shadow: 6px 6px 0 var(--yellow-dark);
+}
+
+div h2 {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 2px 16px;
+  background-color: var(--yellow);
+  border-radius: 12px;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.8;
+}
+
+div h3 {
+  margin: 4px 0 8px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+p {
+  margin: 0 0 6px;
+}
+
+/* ===== รูปภาพ ===== */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-top: 12px;
+  border: 3px solid var(--brown);
+  border-radius: 18px;
+}
+
+/* ===== รายการ (Hobbies) ===== */
+ul {
+  margin: 0;
+  padding-left: 24px;
+}
+
+li::marker {
+  color: var(--coral);
+}
+
+/* ===== ตาราง (Education) =====
+   attribute border="1" ใน HTML ถูกทับด้วยกฎด้านล่าง */
+table {
+  width: 100%;
+  border: 3px solid var(--brown);
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+th,
+td {
+  padding: 10px 16px;
+  border: none;
+  text-align: left;
+}
+
+th {
+  background-color: var(--brown);
+  color: var(--yellow);
+  font-weight: 700;
+}
+
+td {
+  border-top: 2px solid var(--yellow-dark);
+}
+
+tr:nth-child(odd) td {
+  background-color: var(--yellow);
+}
+
+/* ===== แผนที่ ===== */
+iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 260px;
+  margin-top: 12px;
+  border: 3px solid var(--brown);
+  border-radius: 18px;
+}
+
+/* ===== ลิงก์ ===== */
+a {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 8px 22px;
+  background-color: var(--coral);
+  border-radius: 16px;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.15s, transform 0.1s;
+}
+
+a:hover {
+  background-color: #d4463a;
+}
+
+a:active {
+  transform: scale(0.95);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+
+/* ===== การ์ดท้ายเว็บ (Thank You) ===== */
+body > div:last-of-type {
+  background-color: var(--yellow);
+  text-align: center;
+}
+
+body > div:last-of-type h3 {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+/* ===== มือถือ ===== */
+@media (max-width: 480px) {
+  body > h1 {
+    font-size: 26px;
+  }
+  div {
+    padding: 20px;
+  }
+}

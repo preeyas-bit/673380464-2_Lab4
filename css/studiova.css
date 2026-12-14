@@ -1,0 +1,22 @@
+
+:root { --lime: #c1ff72; --ink: #07090b; }
+body { font-family: "Manrope", "Sarabun", sans-serif; background: #fff; color: var(--ink); }
+h1, h2, .navbar-brand { font-weight: 800; letter-spacing: -.02em; }
+.top { background: var(--ink); }
+.navbar .navbar-brand { font-size: 1.7rem; }
+.brand-dot { color: var(--lime); }
+.navbar-toggler { background: #fff; border-radius: 50%; width: 44px; height: 44px; padding: 8px; }
+.hero { min-height: 90vh; display: flex; align-items: flex-end; color: #fff; padding-bottom: 40px;
+        background: linear-gradient(rgba(7,9,11,.15), rgba(7,9,11,.7)), url("../Image/image.jpg") center/cover, var(--ink); }
+.hero h1 { font-size: clamp(2.8rem, 10vw, 7rem); line-height: 1.15; margin: 0; }
+.hero b { color: var(--lime); }
+.go { display: inline-block; background: var(--lime); color: var(--ink); border-radius: 50px; padding: 10px 28px; font-size: 1.5rem; text-decoration: none; margin-top: 12px; }
+.box { background: #f3f4f1; border-radius: 24px; padding: 32px; height: 100%; }
+h2 { font-size: 1.7rem; margin-bottom: 18px; }
+section { scroll-margin-top: 80px; }
+#contact { background: var(--ink); color: #fff; }
+#contact a:not(.btn) { color: var(--lime); }
+.btn-success, .btn-success:hover { background: var(--lime); border-color: var(--lime); color: var(--ink); border-radius: 50px; font-weight: 800; }
+main, footer { display: none; }
+body.info main, body.info footer { display: block; }
+body.info .hero { display: none; }
