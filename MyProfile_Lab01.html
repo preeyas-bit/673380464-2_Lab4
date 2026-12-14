@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Profile - Preeya</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;800&family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/studiova.css">
+    
+</head>
+<body>
+
+    <nav class="navbar navbar-dark top sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Preeya<span class="brand-dot">.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="เปิดเมนู">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link" href="#about">About</a>
+                    <a class="nav-link" href="#favorite">Favorites</a>
+                    <a class="nav-link" href="#education">Education</a>
+                    <a class="nav-link" href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <p>✳ <b>ปรีญา ศรีจันทร์โท</b> 💗<br>ภูมิสารสนเทศศาสตร์ มหาวิทยาลัยขอนแก่น</p>
+            <h1>Welcome to My Website</h1>
+            <a class="go" href="#about" aria-label="ดูข้อมูลของฉัน">↗</a>
+        </div>
+    </header>
+
+    <main class="container py-4">
+        <section class="row g-4 mb-4" id="about">
+            <div class="col-md-6">
+                <div class="box">
+                    <h2>About Me</h2>
+                    <p>ชื่อ-นามสกุล : ปรีญา ศรีจันทร์โท<br>
+                       ชื่อเล่น : แก้ว<br>
+                       มหาวิทยาลัย : มหาวิทยาลัยขอนแก่น<br>
+                       สาขา : ภูมิสารสนเทศศาสตร์</p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="box">
+                    <h2>My Goals</h2>
+                    <p>เป้าหมายของฉันคือการเรียนให้สำเร็จ พัฒนาความรู้และความสามารถของตนเอง มีงานที่มั่นคง และประสบความสำเร็จในอนาคต</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="row g-4 mb-4" id="favorite">
+            <div class="col-md-4">
+                <div class="box">
+                    <h2>My Favorite Animal</h2>
+                    <p>สัตว์ที่ฉันชอบ : หมา</p>
+                    <img src="Image/dog.jpg" class="img-fluid rounded" alt="หมา">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="box">
+                    <h2>My Favorite Food</h2>
+                    <p>อาหารที่ฉันชอบ : ก๋วยเตี๋ยว</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="box">
+                    <h2>My Hobbies</h2>
+                    <ul>
+                        <li>ฟังเพลง</li>
+                        <li>ดูหนังและซีรีส์</li>
+                        <li>ถ่ายภาพ</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="row g-4 mb-4" id="education">
+            <div class="col-lg-6">
+                <div class="box">
+                    <h2>My Education</h2>
+                    <table class="table table-bordered">
+                        <tr><th>หัวข้อ</th><th>รายละเอียด</th></tr>
+                        <tr><td>มหาวิทยาลัย</td><td>มหาวิทยาลัยขอนแก่น</td></tr>
+                        <tr><td>คณะ</td><td>วิทยาลัยการคอมพิวเตอร์</td></tr>
+                        <tr><td>สาขา</td><td>ภูมิสารสนเทศศาสตร์</td></tr>
+                    </table>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="box">
+                    <h2>My University</h2>
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.google.com/maps?q=Khon%20Kaen%20University&output=embed" title="Khon Kaen University"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="box text-center" id="contact">
+            <h2>Contact Me</h2>
+            <p>Email: <a href="mailto:preeya.s@kkumail.com">preeya.s@kkumail.com</a></p>
+            <a class="btn btn-success" href="https://www.w3schools.com/">Visit W3Schools</a>
+        </section>
+        <div class="text-center mt-4"><a class="btn btn-success px-4" href="#home">← กลับหน้าหลัก</a></div>
+    </main>
+
+    <footer class="top text-white text-center py-3">
+        <p class="mb-0">Thank you for visiting my website 💗<br>Copyright © 2026 Preeya Srichantho</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // กดลูกศรหรือเมนู = ไปหน้าข้อมูล, กดชื่อ Preeya = กลับหน้าแรก
+        function showPage() {
+            var id = location.hash.slice(1);
+            var info = id !== "" && id !== "home";
+            document.body.classList.toggle("info", info);
+            if (info) document.getElementById(id)?.scrollIntoView();
+            else window.scrollTo(0, 0);
+        }
+        window.addEventListener("hashchange", showPage);
+        showPage();
+    </script>
+</body>
+</html>
+
+
+
+
